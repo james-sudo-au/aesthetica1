@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AESTHETICA HQ Cosmetic Clinic | Luxe Mockup With SEO Content</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap');
+
+    :root {
+      --bg: #f8f6f2;
+      --cream: #eee8df;
+      --beige: #d6cfc7;
+      --text: #111111;
+      --muted: #6b645d;
+      --dark: #121212;
+      --white: #ffffff;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Inter", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    p { color: #3a3632; margin-bottom: 16px; }
+    ul { margin-left: 18px; color: #3a3632; }
+    li { margin-bottom: 12px; }
+
+    .serif { font-family: "Cormorant Garamond", serif; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 28px;
+      border: 1px solid transparent;
+      background: var(--white);
+      color: var(--text);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      transition: 0.25s ease;
+      cursor: pointer;
+      margin-right: 10px;
+      margin-top: 10px;
+    }
+
+    .btn:hover { transform: translateY(-2px); opacity: 0.88; }
+    .btn.dark { background: var(--dark); color: var(--white); }
+    .btn.outline { background: transparent; color: var(--white); border-color: rgba(255,255,255,0.75); }
+    .btn.light-outline { background: transparent; border-color: var(--text); }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10;
+      padding: 28px 8vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--white);
+    }
+
+    .logo {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 24px;
+      letter-spacing: 0.14em;
+      line-height: 0.9;
+      text-transform: uppercase;
+    }
+
+    .logo span {
+      display: block;
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      font-size: 9px;
+      letter-spacing: 0.35em;
+      margin-top: 5px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    nav a:hover { opacity: 0.65; }
+
+    .hero {
+      min-height: 92vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,0.72), rgba(0,0,0,0.2)),
+        linear-gradient(135deg, #2f2c27 0%, #887665 45%, #d9c8b5 100%);
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 72% 42%, rgba(255,255,255,0.32), transparent 18%),
+        radial-gradient(circle at 80% 65%, rgba(70,45,35,0.55), transparent 28%),
+        radial-gradient(circle at 65% 30%, rgba(220,190,160,0.3), transparent 22%);
+      opacity: 0.72;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: min(var(--max), 84vw);
+      margin: 0 auto;
+      color: var(--white);
+      padding-top: 80px;
+    }
+
+    .hero .kicker {
+      font-size: 13px;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+      color: rgba(255,255,255,0.78);
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(56px, 8vw, 105px);
+      line-height: 0.92;
+      font-weight: 500;
+      max-width: 760px;
+      margin-bottom: 32px;
+    }
+
+    .hero p {
+      max-width: 420px;
+      font-size: 18px;
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 24px;
+    }
+
+    .rule {
+      width: 84px;
+      height: 1px;
+      background: rgba(255,255,255,0.55);
+      margin-bottom: 32px;
+    }
+
+    section { padding: 110px 8vw; }
+    .container { max-width: var(--max); margin: 0 auto; }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      min-height: 560px;
+      padding: 0;
+    }
+
+    .split-text {
+      padding: 90px 8vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--bg);
+    }
+
+    h2, h3, .section-title, .testimonial blockquote {
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 500;
+      line-height: 1.08;
+    }
+
+    h2 { font-size: clamp(38px, 4.2vw, 62px); margin-bottom: 28px; }
+    h3 { font-size: 30px; margin-bottom: 12px; }
+
+    .image-placeholder {
+      min-height: 430px;
+      background:
+        linear-gradient(135deg, rgba(245,238,229,0.2), rgba(40,35,30,0.08)),
+        linear-gradient(135deg, #d6c6b3 0%, #907d69 52%, #f0e5d6 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .image-placeholder::before {
+      content: "";
+      position: absolute;
+      inset: 12%;
+      border: 1px solid rgba(255,255,255,0.32);
+    }
+
+    .image-placeholder::after {
+      content: attr(data-label);
+      position: absolute;
+      bottom: 28px;
+      right: 32px;
+      font-size: 11px;
+      letter-spacing: 0.24em;
+      color: rgba(255,255,255,0.75);
+      text-align: right;
+      max-width: 280px;
+    }
+
+    .feature {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      padding: 0;
+      background: var(--bg);
+    }
+
+    .feature .image-placeholder {
+      min-height: 560px;
+      background: linear-gradient(135deg, #7d6b5d, #d0b5a0);
+    }
+
+    .feature-content {
+      padding: 110px 8vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .seo-section { background: #fffdfb; }
+    .seo-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 70px;
+      align-items: start;
+    }
+
+    .logo-card {
+      min-height: 340px;
+      background: var(--dark);
+      color: white;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 40px;
+      position: sticky;
+      top: 40px;
+    }
+
+    .logo-card .logo { font-size: 32px; }
+
+    .services {
+      background: #fbfaf8;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: clamp(36px, 4vw, 56px);
+      margin-bottom: 48px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      text-align: left;
+    }
+
+    .service-card {
+      background: var(--white);
+      padding-bottom: 28px;
+      transition: 0.25s ease;
+    }
+
+    .service-card:hover { transform: translateY(-4px); }
+
+    .service-img {
+      height: 230px;
+      margin-bottom: 24px;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.1), rgba(0,0,0,0.1)),
+        linear-gradient(135deg, #c7ad98, #6f6258);
+      position: relative;
+    }
+
+    .service-card:nth-child(2n) .service-img { background: linear-gradient(135deg, #e0c9b6, #8c7566); }
+    .service-card:nth-child(3n) .service-img { background: linear-gradient(135deg, #beb1a3, #4e4741); }
+
+    .service-img::after {
+      content: attr(data-alt);
+      position: absolute;
+      inset: auto 18px 18px 18px;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.76);
+      line-height: 1.45;
+    }
+
+    .service-card h3,
+    .service-card p,
+    .service-card a {
+      margin-left: 24px;
+      margin-right: 24px;
+    }
+
+    .service-card h3 {
+      font-size: 27px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 14px;
+      min-height: 92px;
+    }
+
+    .service-card a {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+
+    .suburbs {
+      background: var(--cream);
+      text-align: center;
+    }
+
+    .suburb-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      max-width: 720px;
+      margin: 34px auto 0;
+    }
+
+    .suburb-grid span {
+      padding: 18px;
+      background: rgba(255,255,255,0.55);
+      font-family: "Cormorant Garamond", serif;
+      font-size: 26px;
+    }
+
+    .experience {
+      background: var(--dark);
+      color: var(--white);
+    }
+
+    .experience p, .experience li { color: rgba(255,255,255,0.76); }
+    .experience .eyebrow { color: rgba(255,255,255,0.55); }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 70px;
+      align-items: start;
+    }
+
+    .testimonial {
+      text-align: center;
+      background: #fffdfb;
+      padding: 100px 8vw;
+    }
+
+    .testimonial blockquote {
+      font-size: clamp(34px, 4vw, 54px);
+      max-width: 930px;
+      margin: 0 auto 24px;
+    }
+
+    .cta {
+      background:
+        linear-gradient(90deg, rgba(238,226,213,0.95), rgba(238,226,213,0.72)),
+        linear-gradient(135deg, #dfd0bf, #fff7ed);
+      padding: 95px 8vw;
+    }
+
+    .cta h2 {
+      font-size: clamp(40px, 5vw, 68px);
+      margin-bottom: 14px;
+    }
+
+    footer {
+      background: var(--dark);
+      color: var(--white);
+      padding: 40px 8vw;
+    }
+
+    .footer-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 28px;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      color: rgba(255,255,255,0.7);
+    }
+
+    @media (max-width: 980px) {
+      header { position: absolute; padding: 24px; }
+      nav { display: none; }
+      .hero { min-height: 780px; }
+      .hero-content { width: calc(100% - 48px); }
+      section { padding: 78px 24px; }
+      .split, .feature, .seo-grid, .experience-grid { grid-template-columns: 1fr; }
+      .split-text, .feature-content { padding: 78px 24px; }
+      .service-grid { grid-template-columns: 1fr; }
+      .suburb-grid { grid-template-columns: 1fr; }
+      .logo-card { position: static; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a href="#" class="logo">AESTHETICA<span>HQ</span></a>
+    <nav>
+      <a href="#services">Our Services</a>
+      <a href="#halo">HALO</a>
+      <a href="#clinic">Clinic</a>
+      <a href="#experience">Experience</a>
+      <a href="#book" class="btn outline">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="kicker">AESTHETICA HQ COSMETIC CLINIC</div>
+        <h1>A personalised experience tailored to you.</h1>
+        <div class="rule"></div>
+        <a href="#book" class="btn">Book Now</a>
+        <a href="#services" class="btn outline">Our Services</a>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="split-text">
+        <h2>Elevated aesthetics.<br>Crafted for you.</h2>
+        <p>At AESTHETICA HQ, we believe beauty is personal, and so is the journey to achieving it. Founded in 2025 by Gina and Lo, two dedicated cosmetic nurses with over 18 years of combined experience, our clinic offers a refined, natural approach to aesthetic care.</p>
+        <p>What began as colleagues in a busy clinic has blossomed into a deep partnership built on trust, creativity, and a shared commitment to excellence. Together, we’ve honed our craft alongside leading cosmetic physicians, mastering the art of subtle transformation.</p>
+        <p>We created AESTHETICA HQ to be more than a clinic, it’s an experience. Here, luxury meets integrity, and every treatment is bespoke. We believe in less is more, education over hype, and relationships over transactions.</p>
+        <p>Our goal is simple: to enhance your unique beauty with grace and precision, guiding you through your aesthetic journey with warmth, honesty, and unwavering care.</p>
+        <p>Welcome to AESTHETICA HQ, where expertise, artistry, and heart come together.</p>
+        <div>
+          <a href="#book" class="btn dark">Book Now</a>
+          <a href="#services" class="btn light-outline">Our Services</a>
+        </div>
+      </div>
+      <div class="image-placeholder" data-label="Clinic / Founder Image"></div>
+    </section>
+
+    <section class="feature" id="halo">
+      <div class="image-placeholder" data-label="HALO® TRIBRID™ LASER By Sciton"></div>
+      <div class="feature-content">
+        <div class="eyebrow">ONLY AT AESTHETICA HQ</div>
+        <h2>HALO® TRIBRID™ LASER By Sciton</h2>
+        <p>AESTHETICA HQ is proud to announce that we are the first clinic in Australia and Asia South Pacific to offer the HALO® Tribrid™ Laser by Sciton. This cutting-edge device delivers a triple-wavelength resurfacing laser for highly customised treatments for the skin.</p>
+        <a href="#" class="btn dark">Learn More</a>
+      </div>
+    </section>
+
+    <section class="seo-section" id="clinic">
+      <div class="container seo-grid">
+        <div class="logo-card">
+          <div class="logo">AESTHETICA<span>HQ</span></div>
+        </div>
+
+        <div>
+          <h2>AESTHETICA HQ - Leading Cosmetic Clinic in Sydney</h2>
+          <p>Welcome to AESTHETICA HQ, your trusted cosmetic clinic in Sydney. We are a professional aesthetic clinic dedicated to delivering high-quality cosmetic treatments tailored to your individual needs. Our mission is to combine science, artistry, and personalised care so you feel confident in your own skin.</p>
+          <p>As a Sydney cosmetic clinic, we understand that every person’s journey is unique. Whether you are seeking advanced skin treatments in Sydney, subtle rejuvenation, or comprehensive solutions to support your long-term skin health, our qualified team is here to guide you every step of the way.</p>
+          <a href="#book" class="btn dark">Book Now</a>
+          <a href="#services" class="btn light-outline">Our Services</a>
+
+          <h2 style="margin-top:80px;">Comprehensive Cosmetic Treatments in Sydney</h2>
+          <p>At AESTHETICA HQ, we offer a broad range of cosmetic treatments in Sydney designed to enhance, restore, and support skin vitality. Our services include advanced skin therapies, rejuvenation procedures, and aesthetic care that help you feel your best.</p>
+          <p>While treatment details vary, our philosophy remains consistent – providing safe, ethical, and effective solutions. As a leading aesthetics clinic, we continually refine our offerings to meet the evolving needs of our clients.</p>
+          <p>Some of the most sought-after services at our Sydney cosmetic clinic include:</p>
+          <ul>
+            <li>Skin Rejuvenation – treatments designed to refresh and revitalise your complexion.</li>
+            <li>Hydration & Nutrient Therapies – supporting overall skin health and radiance.</li>
+            <li>Collagen-Boosting Solutions – approaches that aim to improve skin texture and firmness.</li>
+            <li>Volume & Contour Enhancements – tailored treatments that support natural definition, balance, and subtle restoration of facial features.</li>
+          </ul>
+
+          <h2 style="margin-top:80px;">AESTHETICA HQ: An Aesthetic Clinic Sydney Locals Trust</h2>
+          <p>In a city as dynamic as Sydney, finding a cosmetic clinic you can rely on makes all the difference. At AESTHETICA HQ, our reputation is built on trust, transparency, and client satisfaction.</p>
+          <p>From the moment you arrive, our team takes time to understand your priorities and concerns. Every consultation is structured to provide clear information, professional advice, and guidance without pressure. This is what makes us a highly regarded Sydney cosmetic clinic for clients across the region.</p>
+          <p>Our role as a beauty clinic in Sydney goes beyond individual treatments – we aim to educate and empower our clients. By explaining options in a straightforward way, you are equipped to make informed decisions about your skin health and aesthetic journey.</p>
+
+          <h2 style="margin-top:80px;">Commitment to Safety and Professional Excellence</h2>
+          <p>When choosing a Sydney cosmetic clinic, your safety should never be compromised. At AESTHETICA HQ, we uphold strict standards across every aspect of care:</p>
+          <ul>
+            <li>Treatments are performed only by qualified professionals.</li>
+            <li>We comply fully with all Australian medical and advertising regulations, including guidelines set by the Therapeutic Goods Administration (TGA).</li>
+            <li>We provide balanced, accurate information – avoiding unrealistic promises and ensuring transparency at every stage.</li>
+            <li>We encourage consultations before any treatment, allowing you to ask questions and explore your options with confidence.</li>
+          </ul>
+          <p>This commitment to safety and ethics distinguishes us as one of the most trusted cosmetic clinics in Sydney.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="eyebrow">Our Services</div>
+        <h2 class="section-title">Our Services</h2>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-img" data-alt="Black and white close-up of a woman smiling with eyes closed, showing smooth skin and a happy expression."></div>
+            <h3>Wrinkle Treatment</h3>
+            <p>Relax targeted muscles to soften fine lines and prevent deeper wrinkles.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="Close-up of a woman's face in black and white, with her left hand gently touching her cheek near her chin, showing expressive eyes, well-defined eyebrows, and slightly parted lips."></div>
+            <h3>Volumisation Treatment</h3>
+            <p>Restore lost volume, enhance facial contours and smooth lines.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="BBL MOXI HALO"></div>
+            <h3>BBL HEROic, MOXI, HALO TRIBRID</h3>
+            <p>Our advanced laser treatments combine world-leading technology to target pigmentation, redness, uneven tone and texture, fine lines, and visible signs of ageing. Designed to rejuvenate, refine, and restore skin health, these treatments deliver powerful, customised results with minimal downtime</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="Close-up black and white photo of a smiling woman with a hand near her face, showing her eye and part of her smile."></div>
+            <h3>Biostimulating Treatment</h3>
+            <p>Boosts your skin’s own collagen production for gradual, natural rejuvenation and improved firmness over time.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="A woman receiving a cosmetic procedure with a syringe near her cheek, while a person wearing black gloves assists, in a clinical setting."></div>
+            <h3>Bioremodelling Treatment</h3>
+            <p>An injectable skin treatment that deeply hydrates and remodels from within, improving elasticity, firmness, and overall skin quality with minimal downtime.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="A person receiving an injection in their upper arm, with multiple small dots marked on the skin for medical purposes."></div>
+            <h3>Hyperhidrosis Treatment</h3>
+            <p>Reduces excessive sweating by temporarily blocking overactive sweat glands - commonly used underarms, hands, or feet.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="Close-up of a woman's face with neutral expression in black and white."></div>
+            <h3>Face Slimming</h3>
+            <p>Relaxes overactive masseter muscles to contour the lower face and create a softer, more V-shaped jawline.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="A woman with long dark hair is touching her cheek with her eyes closed, appearing to experience pain or discomfort."></div>
+            <h3>Bruxism (Teeth Clenching/Grinding) Treatment</h3>
+            <p>Relieves tension from jaw clenching or teeth grinding by relaxing the masseter muscles, improving comfort and protecting your teeth.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="Close-up of woman lying down with eye makeup makeup, with textured skincare around her eye."></div>
+            <h3>Rejuran Salmon DNA</h3>
+            <p>A skin-repairing injectable made from salmon DNA that improves texture, tone, and elasticity by stimulating cellular regeneration.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="Medical IV drip stand with a bag of IV fluid and an attached tube against a plain background."></div>
+            <h3>IV Vitamin Drips</h3>
+            <p>Delivers a tailored blend of vitamins, minerals, and antioxidants directly into the bloodstream to boost energy, support immunity, and enhance overall wellness from the inside out.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="skinpen miccroneedling"></div>
+            <h3>SkinPen Microneedling</h3>
+            <p>SkinPen® Microneedling is a treatment that stimulates collagen to improve skin texture, tone, and overall skin quality. It can be performed alone or combined with regenerative treatments such as PRP or Exosomes to enhance results.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="A person receiving a hair injection or treatment with a syringe while wearing gloves."></div>
+            <h3>Hair Loss Treatment</h3>
+            <p>Targets thinning hair and promotes regrowth by stimulating scalp and follicle health with your body’s own healing factors or exosomes. goes here</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="A gloved hand holding a plastic device with a funnel and a small bottle, used for a medical or laboratory procedure."></div>
+            <h3>PRP (Platelet Rich Plasma)</h3>
+            <p>Use’s your own blood’s growth factors to stimulate collagen, improve skin texture, and promote hair growth naturally.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="A smiling woman with long hair holding two small vials labeled 'E 50 H' in front of a plain wall."></div>
+            <h3>Exosome Treatment</h3>
+            <p>Delivers powerful cell messengers that boost skin and scalp regeneration, supporting collagen production, healing, and thicker hair growth.</p>
+            <a href="#">More Info</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img" data-alt="LHALA Peel - Glass Skin Treatment"></div>
+            <h3>LHALA Peel - Glass Skin Treatment</h3>
+            <p>A gentle, no-downtime peel that refines pores, smooths texture, and gives a dewy, luminous “glass skin” finish.</p>
+            <a href="#">More Info</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="suburbs">
+      <div class="container">
+        <h2>Our Gregory Hills Clinic is a Short Drive From These Suburbs</h2>
+        <a href="#book" class="btn dark">Book Now</a>
+        <div class="suburb-grid">
+          <span>Camden</span>
+          <span>Campbelltown</span>
+          <span>Harrington Park</span>
+          <span>Liverpool</span>
+          <span>Oran Park</span>
+          <span>Narellan</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="container experience-grid">
+        <div>
+          <div class="eyebrow">Your Experience at AESTHETICA HQ</div>
+          <h2>Your Experience at AESTHETICA HQ</h2>
+        </div>
+
+        <div>
+          <p>From your first consultation to post-treatment care, your experience is our priority. We aim to create a welcoming environment where you feel comfortable discussing your concerns and aspirations.</p>
+          <p>When you visit our cosmetic clinic in Sydney, you can expect:</p>
+          <ul>
+            <li>A calm and professional environment.</li>
+            <li>Warm, attentive staff who value your time and wellbeing.</li>
+            <li>Clear communication about treatment processes, expectations, and aftercare.</li>
+            <li>A personalised journey shaped around your individual goals.</li>
+          </ul>
+          <p>Every detail has been carefully designed to ensure that your time at AESTHETICA HQ is both professional and reassuring.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="book">
+      <div class="container">
+        <h2>Book a Consultation Today!</h2>
+        <p>If you are looking for a trusted cosmetic clinic Sydney locals recommend, AESTHETICA HQ is here for you. Whether you are interested in rejuvenation, advanced skin solutions, or exploring options at a professional aesthetics clinic, we welcome you to book a consultation and discover how we can support your goals.</p>
+        <p>Take the next step towards healthier, more confident skin with AESTHETICA HQ – your partner in personalised cosmetic care.</p>
+        <a href="#" class="btn dark">Book Now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="logo">AESTHETICA<span>HQ</span></div>
+      <div class="footer-links">
+        <a href="#services">Our Services</a>
+        <a href="#halo">HALO</a>
+        <a href="#clinic">Clinic</a>
+        <a href="#book">Book Now</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
